@@ -1,0 +1,1 @@
+<p align="center">&copy; InAI, 2023. Alguns direitos reservados.</p>
